@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22)
+project(packswitcher CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_library(packswitcher SHARED packswitcher.cpp)
+target_link_libraries(packswitcher log)
